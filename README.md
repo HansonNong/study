@@ -1,27 +1,13 @@
-# 学习
+# Study
 
-个人英语学习笔记仓库：把值得精读的英文视频整理成可复习的学习型 Markdown。
+English learning notes from YouTube videos.
 
-## 笔记目录
+## Notes
 
-| 日期 | 主题 | 来源 | 笔记 |
-| --- | --- | --- | --- |
-| 2026-12-18 | 如果巴基斯坦拿到中国的歼-35，印度还等得起吗？ | MACH THEORY（YouTube） | [英语精读笔记](notes/2026-12-18-j35-india-amca.md) |
+- [If Pakistan Gets China's J-35, Can India Afford to Wait?](notes/2026-12-18-j35-india-amca.md) — MACH THEORY, 2026-12-18
 
-## 每篇笔记包含
+## Format
 
-- 视频元信息与原视频链接
-- 原视频简介（英文原文 + 中文速览）
-- 分节精读（每个小节附可点击的时间戳跳转）
-- 关键术语与英语表达积累
-- 复习问题
-- 逐句拆解：一句一行、连续编号，共 157 句
-
-## 目录结构
-
-```text
-学习/
-├── README.md
-└── notes/
-    └── 2026-12-18-j35-india-amca.md
-```
+- Video information and original description
+- Transcript split into a few sections by topic
+- One sentence per line, numbered
